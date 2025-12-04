@@ -1,0 +1,15 @@
+from tkinter import *
+from tkinter import ttk
+root = Tk()
+root.title("вопрос 1")
+root.geometry("600x400+400+200")
+root.resizable(width=True, height=True)
+label = Label(root,text="Ты изучаешь Python?")
+btn = ttk.Button(root,text="да",command =root.destroy)
+butan = ttk.Button(root,text="нет",command =root.destroy)
+label.place(x=250,y=50)
+btn.place(relx=0,rely=0)
+butan.place(relx=1.0,rely=1.0,x=10,y=10,anchor="se",relheight=0.2)
+butn = ttk.Button(text="не знаю",command =root.destroy)
+butn.place(relx=0.4,rely=0.4,relheight=0.2,relwidth=0.2)
+root.mainloop()
